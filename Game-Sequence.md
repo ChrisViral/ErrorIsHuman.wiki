@@ -24,6 +24,6 @@
 ## 5. Closing Sequence
 1. Patient was saved
 2. brief pause before new knock at the door
-3. Will you take the patient? 
-yes -> go to main loop
+3. Will you take the patient?   
+yes -> go to main loop  
 no -> game ends
