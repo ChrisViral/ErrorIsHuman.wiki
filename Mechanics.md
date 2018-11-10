@@ -21,7 +21,8 @@
 ## Stress
 1. Stress builds up whenever you are doing a procedure. Stress makes your hand shaky, making the procedures more difficult.
 2. Stress can be reduced by returning to the Room View.
-3. The more stressed you are, the longer it takes to regain your composure.
+3. Stress increases whenever you make a mistake during a procedure.
+3. Stress remains even after you saved the patient.
 
 ## Maintenance
 Overtime, emergency procedures will be needed to avoid the death of the patient
