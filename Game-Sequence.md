@@ -22,4 +22,8 @@
 ![](https://github.com/StupidChris/ErrorIsHuman/blob/master/mainLoop.PNG)
 
 ## 5. Closing Sequence
-1. I do not know yet...
+1. Patient was saved
+2. brief pause before new knock at the door
+3. Will you take the patient? 
+yes -> go to main loop
+no -> game ends
