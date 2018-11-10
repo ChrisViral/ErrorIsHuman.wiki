@@ -19,7 +19,7 @@
 3. failure and success
 
 ## 4. Main game loop
-Insert image here
+![](https://github.com/StupidChris/ErrorIsHuman/blob/master/mainLoop.PNG)
 
 ## 5. Closing Sequence
 1. I do not know yet...
