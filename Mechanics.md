@@ -20,14 +20,13 @@
 **Failure**: drop in pressure
 ## Stress
 1. Stress builds up whenever you are doing a procedure. Stress makes your hand shaky, making the procedures more difficult.
-2. Stress can be reduced by returning to the Room View.
-3. Stress increases whenever you make a mistake during a procedure.
+2. Stress increases whenever you make a mistake during a procedure.
 3. Stress remains even after you saved the patient.
 
 ## Maintenance
-Overtime, emergency procedures will be needed to avoid the death of the patient
-If you fail often during procedures, maintenance will be more frequent
-these will go from simple replacement of blood bag for transfusion to reanimation
+1. Overtime, emergency procedures will be needed to avoid the death of the patient
+2. If you fail often during procedures, maintenance will be more frequent
+3. These will go from simple replacement of blood bag for transfusion to reanimation
 
 # Dynamic
 ### The player must manage the stress, the procedures and the maintenance. The goal is to give a sense of urgency and forcing the player to both focus on mechanical tasks and stay aware of the timers.
