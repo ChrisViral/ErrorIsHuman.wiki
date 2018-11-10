@@ -1,3 +1,3 @@
 # Pages
-* [[Game Loop]]
+* [[Game Sequence]]
 * [[Mechanics]]
